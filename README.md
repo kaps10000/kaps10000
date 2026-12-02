@@ -10,10 +10,10 @@
 
 <div align="center">
 
-### 📊 Stats
+### Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=kaps10000&show_icons=true&theme=transparent&hide_border=true&icon_color=58A6FF&title_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaps10000&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" width="48%" />
+<img src="./cards/stats.svg" alt="GitHub stats" width="48%" />
+<img src="./cards/languages.svg" alt="Top languages" width="48%" />
 
 </div>
 
@@ -37,9 +37,9 @@ Monitoring   Grafana · Prometheus · Loki · AlertManager
 
 <div align="center">
 
-### 📈 Activity
+### Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kaps10000&theme=github-compact&hide_border=true&bg_color=00000000&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&area_color=58A6FF&v=2)](https://github.com/kaps10000)
+[![Contributions over the last 31 days](./cards/activity.svg)](https://github.com/kaps10000)
 
 ---
 
